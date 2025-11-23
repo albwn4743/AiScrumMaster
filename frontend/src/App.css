@@ -1,0 +1,47 @@
+/* src/App.css */
+
+.container {
+  width: 95%;
+  max-width: 950px;
+  margin: auto;
+  padding: 30px 20px;
+  background: #f8f9fa;
+}
+
+.centered {
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.form input,
+.form select {
+  margin: 4px 4px 4px 0;
+  padding: 5px;
+}
+
+button {
+  margin: 2px;
+  padding: 5px 12px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+button.danger {
+  background-color: #ffcfd1;
+  color: #c00;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}

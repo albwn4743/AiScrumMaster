@@ -1,0 +1,26 @@
+/* src/User.css */
+.user-container {
+  padding: 20px;
+  background-color: #f1f1f1;
+  border-radius: 6px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.sprint-section {
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 4px;
+}
+
+.tasks-list {
+  margin-top: 10px;
+  padding-left: 15px;
+}
+
+.task-item {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+}
